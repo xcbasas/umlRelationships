@@ -80,3 +80,7 @@ print(f"\n{counselor1.get_name()}")
 print(f"{counselor1.get_age()}")
 counselor1.assist_students()
 print(counselor1.role())
+
+person = [student1, teacher1, principal1]
+for i in person:
+    print(i.role())
