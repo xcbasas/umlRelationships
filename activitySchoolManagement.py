@@ -46,13 +46,22 @@ class Principal(Person):
     def role(self):
         return f"{self.name} is the principal"
 
+class GuidanceCounselor(Person):
+    def __init__(self, name, age):
+        super().__init__(name, age)
+
+    def assist_students(self):
+        print(f"{self.name} is helping the students")
+
+    def role(self):
+        return f"{self.name} is a guidance counselor"
+
 
 student1 = Student("Mona", 20)
 print(student1.get_name())
 print(student1.get_age())
 student1.study()
 print(student1.role())
-
 
 teacher1 = Teacher("Lina", 30)
 print(f"\n{teacher1.get_name()}")
@@ -65,3 +74,9 @@ print(f"\n{principal1.get_name()}")
 print(f"{principal1.get_age()}")
 principal1.manage_school()
 print(principal1.role())
+
+counselor1 = GuidanceCounselor("Ms. Y", 40)
+print(f"\n{counselor1.get_name()}")
+print(f"{counselor1.get_age()}")
+counselor1.assist_students()
+print(counselor1.role())
