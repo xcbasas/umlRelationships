@@ -1,4 +1,5 @@
-class Person:
+from abc import ABC, abstractmethod
+class Person(ABC):
     def __init__(self, name, age):
         self.name = name
         self.__age = age
@@ -9,6 +10,7 @@ class Person:
     def get_age(self):
         return f"Age: {self.__age}"
 
+    @abstractmethod
     def role(self):
         return f"{self.name} is a person"
 
